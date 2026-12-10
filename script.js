@@ -7,6 +7,7 @@ Users.forEach(u=>{
     output.innerHTML+=`
     <p>${u.email}</p>
     <img src="${u.image}">
+    <p>${u.university}</p>
     `;
 })
 console.log(num);
